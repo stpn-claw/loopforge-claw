@@ -1,0 +1,148 @@
+.panel {
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-top: 1rem;
+  background: #fff;
+}
+
+.header {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.metaRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 0.75rem;
+}
+
+.metaItem {
+  white-space: nowrap;
+}
+
+.narrativeSection {
+  margin-bottom: 0.75rem;
+}
+
+.narrativeList {
+  list-style: none;
+  padding: 0;
+  margin: 0.25rem 0 0;
+}
+
+.narrativeItem {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.narrativeKind {
+  font-weight: 600;
+  margin-right: 0.25rem;
+}
+
+.empty {
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.agentsSection {
+  margin-top: 0.5rem;
+}
+
+.agentsList {
+  list-style: none;
+  padding: 0;
+  margin: 0.25rem 0 0;
+}
+
+.agentRow {
+  font-size: 0.9rem;
+  color: #222;
+  margin-bottom: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.agentName {
+  font-weight: 600;
+  margin-right: 0.25rem;
+}
+
+.agentMeta {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+/* Agent visual language additions (Sub‑Sprint 4.2) */
+.agentLeft {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #e5e7eb; /* neutral gray */
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.stressDot {
+  display: inline-block;
+  width: 12px; /* Sub‑Sprint 4.4: slightly larger for scanability */
+  height: 12px; /* Sub‑Sprint 4.4 */
+  border-radius: 50%;
+  margin-left: 0.25rem;
+  vertical-align: middle; /* center better alongside text */
+}
+
+.badges {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem; /* keep parity with Episode Agents Overview */
+  margin-left: 0.5rem; /* grouped away from name/role */
+  margin-right: 0.4rem; /* Sub‑Sprint 4.4: separation before " • cause …" */
+}
+
+.badge {
+  font-size: 0.75rem;
+  border-radius: 6px; /* match Episode Agents Overview */
+  background: rgba(0,0,0,0.06);
+  padding: 2px 6px;
+  display: inline-flex; /* better vertical centering */
+  align-items: center;
+}
+
+.summary {
+  font-size: 0.9rem;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+/* Tension bar */
+.tensionBar {
+  height: 6px;
+  width: 100%;
+  background: rgba(0,0,0,0.06);
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 0.35rem 0 0.5rem;
+}
+
+.tensionFill {
+  height: 100%;
+  width: 0%;
+  background: #4FA3FF; /* default */
+  border-radius: 4px;
+}

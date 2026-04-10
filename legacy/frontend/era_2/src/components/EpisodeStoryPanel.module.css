@@ -1,0 +1,42 @@
+.panel {
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-top: 1rem;
+  background: #fff;
+}
+
+.empty {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+.sectionTitle {
+  font-weight: 600;
+  margin: 0.25rem 0;
+}
+
+.subSectionTitle {
+  font-variant: small-caps;
+  font-weight: 600;
+  color: #374151;
+  margin: 0.25rem 0 0.15rem;
+}
+
+.blocks {
+  margin-top: 0.25rem;
+}
+
+.block {
+  padding: 0.25rem 0;
+  border-bottom: 1px dashed rgba(0,0,0,0.06);
+}
+
+.block strong {
+  margin-right: 0.25rem;
+}
+
+.muted {
+  color: #6b7280;
+  font-size: 0.9rem;
+}

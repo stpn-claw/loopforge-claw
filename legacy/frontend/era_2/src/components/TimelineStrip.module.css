@@ -1,0 +1,87 @@
+.strip {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.625rem; /* ~0.625rem between items to match rhythm */
+  flex-wrap: nowrap; /* keep in one row */
+  overflow-x: auto; /* allow horizontal scroll on small widths */
+  -webkit-overflow-scrolling: touch;
+  padding: 0.5rem 0.25rem; /* small breathing room for scrollbars */
+  border-top: 1px solid #eee; /* subtle divider from header */
+}
+
+.day {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.35rem 0.6rem;
+  border: 1px solid rgba(0,0,0,0.15);
+  border-radius: 6px;
+  background: #fff;
+  color: #222;
+  font-size: 0.9rem;
+  cursor: pointer;
+  white-space: nowrap; /* keep label intact */
+  flex: none; /* prevent flex from shrinking items */
+}
+
+/* Keyboard focus visibility */
+.day:focus-visible,
+.day[data-focus="true"] {
+  outline: 3px solid #2563eb; /* accessible contrast */
+  outline-offset: 2px;
+}
+
+.day:hover {
+  background: #f7f9fc;
+}
+
+.selected {
+  background: #e9f1ff;
+  border-color: #6aa0ff;
+  font-weight: 600;
+}
+
+.label {
+  white-space: nowrap;
+}
+
+/* Tension dot */
+.dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #4FA3FF; /* default */
+  display: inline-block;
+  margin-right: 0.4rem;
+  transition: box-shadow 120ms ease;
+}
+
+.dotSelected {
+  box-shadow: 0 0 0 2px #333 inset, 0 0 0 2px #333; /* visible ring without resizing */
+}
+
+/* Hover halo (soft ring) */
+.day:hover .dot {
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+}
+
+/* Summary indicator for each day (arrow + optional agent name) */
+.summary {
+  display: inline-block;
+  margin-left: 0.4rem;
+  font-size: 0.75rem;
+  color: #666; /* muted baseline */
+}
+
+.up {
+  color: #b91c1c; /* subtle red */
+}
+
+.down {
+  color: #059669; /* subtle green */
+}
+
+.flat {
+  color: #6b7280; /* neutral gray */
+}
