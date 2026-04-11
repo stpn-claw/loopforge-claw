@@ -56,6 +56,7 @@ class WorldSnapshot:
     rooms: Dict[str, RoomSnapshot]
     risk_meter: float
     reputation: float
+    schema_version: str = "1.0.0"
     event_count: int = 0  # from DayResult if available
     chaos_total: float = 0.0  # from DayResult if available
 
