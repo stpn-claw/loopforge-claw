@@ -1,0 +1,211 @@
+{
+  "cycle_id": "cycle_observe_20260411_075443",
+  "timestamp": "2026-04-11T07:54:43.428620",
+  "schema_version": "1.0.0",
+  "mode": "observe",
+  "goal_stub": "Example observation cycle",
+  "current_cycle_intent": "Example cycle demonstrating all trace surfaces",
+  "observation_ref": null,
+  "observation_snapshot": {
+    "snapshot_id": "snapshot_0000_20260411_075443",
+    "timestamp": "2026-04-11T07:54:43.428620",
+    "day_index": 0,
+    "money": 0.0,
+    "workers_count": 24,
+    "worker_stats": {
+      "smartness": 55.0,
+      "ambition": 50.0,
+      "obedience": 50.0,
+      "fatigue": 5.0,
+      "morale": 50.0
+    },
+    "rooms": {
+      "security": {
+        "room_id": "security",
+        "assigned_supervisor": null,
+        "assigned_workers": 0,
+        "tension": 0.0,
+        "brains_multiplier": 1.0,
+        "accident_multiplier": 1.0,
+        "accident_chance_add": 0.0,
+        "quality_add": 0.0,
+        "capacity": 6,
+        "throughput": 1.2,
+        "risk": 0.25,
+        "quality_base": 45.0
+      },
+      "conveyor": {
+        "room_id": "conveyor",
+        "assigned_supervisor": null,
+        "assigned_workers": 0,
+        "tension": 0.0,
+        "brains_multiplier": 1.0,
+        "accident_multiplier": 1.0,
+        "accident_chance_add": 0.0,
+        "quality_add": 0.0,
+        "capacity": 8,
+        "throughput": 1.6,
+        "risk": 0.2,
+        "quality_base": 40.0
+      },
+      "burnin_theatre": {
+        "room_id": "burnin_theatre",
+        "assigned_supervisor": null,
+        "assigned_workers": 0,
+        "tension": 0.0,
+        "brains_multiplier": 1.0,
+        "accident_multiplier": 1.0,
+        "accident_chance_add": 0.0,
+        "quality_add": 0.0,
+        "capacity": 5,
+        "throughput": 1.0,
+        "risk": 0.3,
+        "quality_base": 55.0
+      },
+      "cognition_brewery": {
+        "room_id": "cognition_brewery",
+        "assigned_supervisor": null,
+        "assigned_workers": 0,
+        "tension": 0.0,
+        "brains_multiplier": 1.0,
+        "accident_multiplier": 1.0,
+        "accident_chance_add": 0.0,
+        "quality_add": 0.0,
+        "capacity": 4,
+        "throughput": 1.1,
+        "risk": 0.15,
+        "quality_base": 60.0
+      },
+      "weaving_gallery": {
+        "room_id": "weaving_gallery",
+        "assigned_supervisor": null,
+        "assigned_workers": 0,
+        "tension": 0.0,
+        "brains_multiplier": 1.0,
+        "accident_multiplier": 1.0,
+        "accident_chance_add": 0.0,
+        "quality_add": 0.0,
+        "capacity": 4,
+        "throughput": 0.9,
+        "risk": 0.1,
+        "quality_base": 65.0
+      },
+      "brain_forge": {
+        "room_id": "brain_forge",
+        "assigned_supervisor": null,
+        "assigned_workers": 0,
+        "tension": 0.0,
+        "brains_multiplier": 1.0,
+        "accident_multiplier": 1.0,
+        "accident_chance_add": 0.0,
+        "quality_add": 0.0,
+        "capacity": 7,
+        "throughput": 2.0,
+        "risk": 0.35,
+        "quality_base": 50.0
+      }
+    },
+    "risk_meter": 0.0,
+    "reputation": 0.0,
+    "schema_version": "1.0.0",
+    "event_count": 0,
+    "chaos_total": 0.0
+  },
+  "observation_summary": {
+    "day": 0,
+    "money": 0.0,
+    "total_workers": 24,
+    "workers_assigned": 0,
+    "rooms_operational": 0,
+    "avg_tension": 0.0,
+    "risk_meter": 0.0,
+    "reputation": 0.0,
+    "event_count": 0,
+    "chaos_total": 0.0
+  },
+  "scenario_ref": null,
+  "scenario_run": null,
+  "scenario_name": null,
+  "scenario_seed": null,
+  "comparison_ref": null,
+  "comparison_summary": null,
+  "comparison_id": null,
+  "candidate_interventions": [
+    {
+      "intervention_id": "example_int_001",
+      "timestamp": "2026-04-11T07:54:43.428620",
+      "intervention_type": "adjust_plan",
+      "requested_effect": "Example plan adjustment",
+      "parameters": {
+        "room_id": "conveyor",
+        "adjustment_type": "allocate_workers",
+        "worker_count": 5
+      }
+    },
+    {
+      "intervention_id": "example_int_002",
+      "timestamp": "2026-04-11T07:54:43.428620",
+      "intervention_type": "switch_policy",
+      "requested_effect": "Example policy switch",
+      "parameters": {
+        "policy_name": "quality"
+      }
+    }
+  ],
+  "validation_results": [
+    {
+      "intervention_id": "example_int_001",
+      "timestamp": "2026-04-11T07:54:43.428620",
+      "schema_version": "1.0.0",
+      "intervention_type": "plan_adjustment",
+      "requested_effect": "Example plan adjustment",
+      "risk_class": "R2",
+      "supported": true,
+      "rejection_reasons": [],
+      "mapped_changes": {
+        "type": "plan_adjustment",
+        "adjustment": "allocate_workers",
+        "room_id": "conveyor",
+        "worker_count": 5,
+        "description": "Allocate 5 workers to room conveyor"
+      },
+      "dry_run_summary": "Dry-run: Would adjust plan for room conveyor (allocate_workers)",
+      "affected_surfaces": [
+        "day_plan",
+        "simulation_inputs"
+      ],
+      "requires_approval": true
+    },
+    {
+      "intervention_id": "example_int_002",
+      "timestamp": "2026-04-11T07:54:43.428620",
+      "schema_version": "1.0.0",
+      "intervention_type": "policy_switch",
+      "requested_effect": "Example policy switch",
+      "risk_class": "R1",
+      "supported": true,
+      "rejection_reasons": [],
+      "mapped_changes": {
+        "type": "policy_switch",
+        "policy_name": "quality",
+        "description": "Switch to quality policy"
+      },
+      "dry_run_summary": "Dry-run: Would switch to quality policy",
+      "affected_surfaces": [
+        "policy",
+        "event_choices"
+      ],
+      "requires_approval": false
+    }
+  ],
+  "chosen_action_stub": "Observe only, no action taken",
+  "expected_outcome_stub": "Snapshot captured for later comparison",
+  "actual_outcome_stub": "Snapshot captured successfully",
+  "next_tension_stub": "Example next tension: choose between supported interventions",
+  "founder_review_needed": true,
+  "cycle_duration_ms": null,
+  "workspace_health": "healthy",
+  "notes": [
+    "Observation cycle generated via snapshot API"
+  ]
+}
