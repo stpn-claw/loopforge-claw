@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0.0",
+  "scenarios": {
+    "baseline_day_0": {
+      "scenario_id": "baseline_day_0",
+      "name": "Baseline Day 0",
+      "description": "Minimal operation on day 0 with safety-first policy",
+      "seed": 424242,
+      "day_index": 0,
+      "plan_template": {
+        "supervisor_assignment": {
+          "security": "LIMEN",
+          "conveyor": "STILETTO"
+        },
+        "workers_allocated": {
+          "security": 4,
+          "conveyor": 4
+        },
+        "production_plan": "BRAINS"
+      },
+      "policy_name": "safety_first",
+      "tags": [
+        "baseline",
+        "day0",
+        "minimal"
+      ],
+      "schema_version": "1.0.0"
+    },
+    "production_day_3": {
+      "scenario_id": "production_day_3",
+      "name": "Production Focus Day 3",
+      "description": "Maximize brains production on day 3 with greed policy",
+      "seed": 123456,
+      "day_index": 3,
+      "plan_template": {
+        "supervisor_assignment": {
+          "security": "LIMEN",
+          "conveyor": "STILETTO",
+          "burnin_theatre": "CATHEXIS"
+        },
+        "workers_allocated": {
+          "security": 6,
+          "conveyor": 8,
+          "burnin_theatre": 5
+        },
+        "production_plan": "BRAINS"
+      },
+      "policy_name": "greed",
+      "tags": [
+        "production",
+        "day3",
+        "brains"
+      ],
+      "schema_version": "1.0.0"
+    },
+    "worker_growth_day_5": {
+      "scenario_id": "worker_growth_day_5",
+      "name": "Worker Growth Day 5",
+      "description": "Focus on converting brains to workers on day 5",
+      "seed": 789012,
+      "day_index": 5,
+      "plan_template": {
+        "supervisor_assignment": {
+          "security": "LIMEN",
+          "conveyor": "STILETTO",
+          "brain_forge": "FORGE_UNKNOWN"
+        },
+        "workers_allocated": {
+          "security": 4,
+          "conveyor": 4,
+          "brain_forge": 7
+        },
+        "production_plan": "WORKERS"
+      },
+      "policy_name": "safety_first",
+      "tags": [
+        "growth",
+        "day5",
+        "workers"
+      ],
+      "schema_version": "1.0.0"
+    },
+    "quality_day_2": {
+      "scenario_id": "quality_day_2",
+      "name": "Quality Focus Day 2",
+      "description": "Prioritize quality over quantity with quality policy",
+      "seed": 555555,
+      "day_index": 2,
+      "plan_template": {
+        "supervisor_assignment": {
+          "cognition_brewery": "CATHEXIS",
+          "weaving_gallery": "THRUM"
+        },
+        "workers_allocated": {
+          "cognition_brewery": 4,
+          "weaving_gallery": 4
+        },
+        "production_plan": "BRAINS"
+      },
+      "policy_name": "quality",
+      "tags": [
+        "quality",
+        "day2",
+        "craft"
+      ],
+      "schema_version": "1.0.0"
+    }
+  }
+}
