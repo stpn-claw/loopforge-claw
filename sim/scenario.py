@@ -258,3 +258,34 @@ def get_run_summary(run: ScenarioRun) -> Dict[str, Any]:
         "start_workers": start_workers,
         "end_workers": end_workers,
     }
+
+
+def scenario_from_json(json_str: str) -> ScenarioRun:
+    """
+    Reconstruct a ScenarioRun from JSON string.
+    
+    Args:
+        json_str: JSON string representation
+    
+    Returns:
+        ScenarioRun object
+    """
+    import json
+    data = json.loads(json_str)
+    
+    return ScenarioRun(
+        run_id=data["run_id"],
+        timestamp=data["timestamp"],
+        scenario_name=data["scenario_name"],
+        seed=data["seed"],
+        day_index=data["day_index"],
+        plan_summary=data["plan_summary"],
+        policy_name=data["policy_name"],
+        start_snapshot=data["start_snapshot"],
+        end_snapshot=data["end_snapshot"],
+        metrics=data["metrics"],
+        event_count=data["event_count"],
+        event_summary=data["event_summary"],
+        schema_version=data.get("schema_version", "1.0.0"),
+        duration_ms=data.get("duration_ms"),
+    )
