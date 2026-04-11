@@ -1,0 +1,132 @@
+{
+  "devlog_id": "devlog_cycle_observe_20260411_114830",
+  "timestamp": "2026-04-11T11:48:30.799399",
+  "schema_version": "1.0.0",
+  "cycle_id": "cycle_observe_20260411_114830",
+  "cycle_mode": "observe",
+  "narrative_fragments": [
+    {
+      "fragment_id": "frag_mode_cycle_observe_20260411_114830",
+      "narrative_type": "observation",
+      "text": "Cycle mode: observe",
+      "timestamp": "2026-04-11T11:48:30.799399",
+      "confidence": 1.0,
+      "evidence_refs": [],
+      "belief_refs": [],
+      "cycle_ref": "cycle_observe_20260411_114830"
+    },
+    {
+      "fragment_id": "frag_goal_cycle_observe_20260411_114830",
+      "narrative_type": "decision",
+      "text": "Goal: Example observation cycle",
+      "timestamp": "2026-04-11T11:48:30.799399",
+      "confidence": 1.0,
+      "evidence_refs": [],
+      "belief_refs": [],
+      "cycle_ref": "cycle_observe_20260411_114830"
+    },
+    {
+      "fragment_id": "frag_intent_cycle_observe_20260411_114830",
+      "narrative_type": "decision",
+      "text": "Intent: Example cycle demonstrating all trace surfaces",
+      "timestamp": "2026-04-11T11:48:30.799399",
+      "confidence": 1.0,
+      "evidence_refs": [],
+      "belief_refs": [],
+      "cycle_ref": "cycle_observe_20260411_114830"
+    },
+    {
+      "fragment_id": "frag_interventions_cycle_observe_20260411_114830",
+      "narrative_type": "decision",
+      "text": "Evaluated 2 candidate intervention(s)",
+      "timestamp": "2026-04-11T11:48:30.799399",
+      "confidence": 1.0,
+      "evidence_refs": [],
+      "belief_refs": [],
+      "cycle_ref": "cycle_observe_20260411_114830"
+    },
+    {
+      "fragment_id": "frag_outcome_cycle_observe_20260411_114830",
+      "narrative_type": "outcome",
+      "text": "Outcome: Snapshot captured successfully",
+      "timestamp": "2026-04-11T11:48:30.799399",
+      "confidence": 1.0,
+      "evidence_refs": [],
+      "belief_refs": [],
+      "cycle_ref": "cycle_observe_20260411_114830"
+    },
+    {
+      "fragment_id": "frag_tension_cycle_observe_20260411_114830",
+      "narrative_type": "tension",
+      "text": "Next tension: Example next tension: choose between supported interventions",
+      "timestamp": "2026-04-11T11:48:30.799399",
+      "confidence": 1.0,
+      "evidence_refs": [],
+      "belief_refs": [],
+      "cycle_ref": "cycle_observe_20260411_114830"
+    }
+  ],
+  "evidence_references": [
+    {
+      "ref_id": "example_int_001",
+      "artifact_type": "validation",
+      "artifact_path": "traces/example_int_001_validation.json",
+      "description": "Intervention validation result",
+      "significance": "high"
+    },
+    {
+      "ref_id": "example_int_002",
+      "artifact_type": "validation",
+      "artifact_path": "traces/example_int_002_validation.json",
+      "description": "Intervention validation result",
+      "significance": "medium"
+    },
+    {
+      "ref_id": "cycle_observe_20260411_114830",
+      "artifact_type": "trace",
+      "artifact_path": "traces/cycle_observe_20260411_114830.json",
+      "description": "Complete cycle trace bundle",
+      "significance": "high"
+    }
+  ],
+  "belief_contexts": [
+    {
+      "belief_id": "belief_simulation_20260411_114830",
+      "statement": "Simulation is programmatically accessible via Python API",
+      "confidence": 0.95,
+      "category": "simulation",
+      "relevance": "Informs simulation understanding and expectations"
+    },
+    {
+      "belief_id": "belief_system_20260411_114830",
+      "statement": "Test hygiene matters for integration quality",
+      "confidence": 0.75,
+      "category": "system",
+      "relevance": "Affects system integration and capability assessment"
+    },
+    {
+      "belief_id": "belief_founder_20260411_114830",
+      "statement": "Founder oversight is active and precise",
+      "confidence": 0.85,
+      "category": "founder",
+      "relevance": "Shapes founder alignment and approval expectations"
+    }
+  ],
+  "title_stub": "Observation: Example observation cycle",
+  "summary_stub": "Snapshot captured successfully",
+  "decision_points": [
+    "Chose observe mode",
+    "Set goal: Example observation cycle",
+    "Evaluated 2 interventions",
+    "Chosen action: Observe only, no action taken"
+  ],
+  "next_tensions": [
+    "Example next tension: choose between supported interventions",
+    "Founder review required before next action"
+  ],
+  "founder_review_needed": true,
+  "workspace_health": "healthy",
+  "notes": [
+    "Observation cycle generated via snapshot API"
+  ]
+}
