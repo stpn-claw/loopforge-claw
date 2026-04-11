@@ -1,0 +1,16 @@
+{
+  "intervention_id": "int_rewrite_canon_20260410_213607",
+  "timestamp": "2026-04-10T21:36:07.819733",
+  "schema_version": "1.0.0",
+  "intervention_type": "unsupported",
+  "requested_effect": "Rewrite canonical lore (unsupported)",
+  "risk_class": "R4",
+  "supported": false,
+  "rejection_reasons": [
+    "Unsupported intervention type: rewrite_canon"
+  ],
+  "mapped_changes": {},
+  "dry_run_summary": "Rejected: Unsupported intervention type: rewrite_canon",
+  "affected_surfaces": [],
+  "requires_approval": true
+}
