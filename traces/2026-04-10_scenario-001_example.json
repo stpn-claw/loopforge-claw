@@ -1,0 +1,325 @@
+{
+  "run_id": "run_test_basic_012345_20260410_204305",
+  "timestamp": "2026-04-10T20:43:05.635906",
+  "scenario_name": "test_basic",
+  "seed": 12345,
+  "day_index": 0,
+  "plan_summary": {
+    "production_plan": "BRAINS",
+    "supervisors_assigned": 3,
+    "total_workers_allocated": 12,
+    "rooms_with_workers": 3
+  },
+  "policy_name": "safety_first",
+  "start_snapshot": {
+    "snapshot_id": "snapshot_0000_20260410_204305",
+    "timestamp": "2026-04-10T20:43:05.631914",
+    "day_index": 0,
+    "money": 0.0,
+    "workers_count": 24,
+    "worker_stats": {
+      "smartness": 55.0,
+      "ambition": 50.0,
+      "obedience": 50.0,
+      "fatigue": 5.0,
+      "morale": 50.0
+    },
+    "rooms": {
+      "security": {
+        "room_id": "security",
+        "assigned_supervisor": null,
+        "assigned_workers": 0,
+        "tension": 0.0,
+        "brains_multiplier": 1.0,
+        "accident_multiplier": 1.0,
+        "accident_chance_add": 0.0,
+        "quality_add": 0.0,
+        "capacity": 6,
+        "throughput": 1.2,
+        "risk": 0.25,
+        "quality_base": 45.0
+      },
+      "conveyor": {
+        "room_id": "conveyor",
+        "assigned_supervisor": null,
+        "assigned_workers": 0,
+        "tension": 0.0,
+        "brains_multiplier": 1.0,
+        "accident_multiplier": 1.0,
+        "accident_chance_add": 0.0,
+        "quality_add": 0.0,
+        "capacity": 8,
+        "throughput": 1.6,
+        "risk": 0.2,
+        "quality_base": 40.0
+      },
+      "burnin_theatre": {
+        "room_id": "burnin_theatre",
+        "assigned_supervisor": null,
+        "assigned_workers": 0,
+        "tension": 0.0,
+        "brains_multiplier": 1.0,
+        "accident_multiplier": 1.0,
+        "accident_chance_add": 0.0,
+        "quality_add": 0.0,
+        "capacity": 5,
+        "throughput": 1.0,
+        "risk": 0.3,
+        "quality_base": 55.0
+      },
+      "cognition_brewery": {
+        "room_id": "cognition_brewery",
+        "assigned_supervisor": null,
+        "assigned_workers": 0,
+        "tension": 0.0,
+        "brains_multiplier": 1.0,
+        "accident_multiplier": 1.0,
+        "accident_chance_add": 0.0,
+        "quality_add": 0.0,
+        "capacity": 4,
+        "throughput": 1.1,
+        "risk": 0.15,
+        "quality_base": 60.0
+      },
+      "weaving_gallery": {
+        "room_id": "weaving_gallery",
+        "assigned_supervisor": null,
+        "assigned_workers": 0,
+        "tension": 0.0,
+        "brains_multiplier": 1.0,
+        "accident_multiplier": 1.0,
+        "accident_chance_add": 0.0,
+        "quality_add": 0.0,
+        "capacity": 4,
+        "throughput": 0.9,
+        "risk": 0.1,
+        "quality_base": 65.0
+      },
+      "brain_forge": {
+        "room_id": "brain_forge",
+        "assigned_supervisor": null,
+        "assigned_workers": 0,
+        "tension": 0.0,
+        "brains_multiplier": 1.0,
+        "accident_multiplier": 1.0,
+        "accident_chance_add": 0.0,
+        "quality_add": 0.0,
+        "capacity": 7,
+        "throughput": 2.0,
+        "risk": 0.35,
+        "quality_base": 50.0
+      }
+    },
+    "risk_meter": 0.0,
+    "reputation": 0.0,
+    "schema_version": "1.0.0",
+    "event_count": 0,
+    "chaos_total": 0.0
+  },
+  "end_snapshot": {
+    "snapshot_id": "snapshot_0000_20260410_204305",
+    "timestamp": "2026-04-10T20:43:05.633912",
+    "day_index": 0,
+    "money": 503.6328000000001,
+    "workers_count": 24,
+    "worker_stats": {
+      "smartness": 55.0,
+      "ambition": 50.0,
+      "obedience": 56.0,
+      "fatigue": 5.0,
+      "morale": 50.0
+    },
+    "rooms": {
+      "security": {
+        "room_id": "security",
+        "assigned_supervisor": "LIMEN",
+        "assigned_workers": 4,
+        "tension": 0.0,
+        "brains_multiplier": 0.8,
+        "accident_multiplier": 0.4000000000000001,
+        "accident_chance_add": 0.0,
+        "quality_add": 3.0,
+        "capacity": 6,
+        "throughput": 1.2,
+        "risk": 0.25,
+        "quality_base": 45.0
+      },
+      "conveyor": {
+        "room_id": "conveyor",
+        "assigned_supervisor": "STILETTO",
+        "assigned_workers": 4,
+        "tension": 0.0,
+        "brains_multiplier": 1.2000000000000002,
+        "accident_multiplier": 0.8,
+        "accident_chance_add": 0.0,
+        "quality_add": -4.0,
+        "capacity": 8,
+        "throughput": 1.6,
+        "risk": 0.2,
+        "quality_base": 40.0
+      },
+      "burnin_theatre": {
+        "room_id": "burnin_theatre",
+        "assigned_supervisor": "CATHEXIS",
+        "assigned_workers": 4,
+        "tension": 0.0,
+        "brains_multiplier": 1.0,
+        "accident_multiplier": 1.0,
+        "accident_chance_add": -0.05,
+        "quality_add": 0.0,
+        "capacity": 5,
+        "throughput": 1.0,
+        "risk": 0.3,
+        "quality_base": 55.0
+      },
+      "cognition_brewery": {
+        "room_id": "cognition_brewery",
+        "assigned_supervisor": null,
+        "assigned_workers": 0,
+        "tension": 0.0,
+        "brains_multiplier": 1.0,
+        "accident_multiplier": 1.0,
+        "accident_chance_add": 0.0,
+        "quality_add": 0.0,
+        "capacity": 4,
+        "throughput": 1.1,
+        "risk": 0.15,
+        "quality_base": 60.0
+      },
+      "weaving_gallery": {
+        "room_id": "weaving_gallery",
+        "assigned_supervisor": null,
+        "assigned_workers": 0,
+        "tension": 0.0,
+        "brains_multiplier": 1.0,
+        "accident_multiplier": 1.0,
+        "accident_chance_add": 0.0,
+        "quality_add": 0.0,
+        "capacity": 4,
+        "throughput": 0.9,
+        "risk": 0.1,
+        "quality_base": 65.0
+      },
+      "brain_forge": {
+        "room_id": "brain_forge",
+        "assigned_supervisor": null,
+        "assigned_workers": 0,
+        "tension": 0.0,
+        "brains_multiplier": 1.0,
+        "accident_multiplier": 1.0,
+        "accident_chance_add": 0.0,
+        "quality_add": 0.0,
+        "capacity": 7,
+        "throughput": 2.0,
+        "risk": 0.35,
+        "quality_base": 50.0
+      }
+    },
+    "risk_meter": 0.0,
+    "reputation": 0.0,
+    "schema_version": "1.0.0",
+    "event_count": 8,
+    "chaos_total": 1.0
+  },
+  "metrics": {
+    "money_delta": 503.6328000000001,
+    "brains_produced": 50.36328000000001,
+    "brains_sold": 50.36328000000001,
+    "new_workers": 0,
+    "workers_lost": 0,
+    "chaos": 1.0,
+    "worker_stat_deltas": {
+      "smartness": 0.0,
+      "ambition": 0.0,
+      "obedience": 6.0,
+      "fatigue": 0.0,
+      "morale": 0.0
+    }
+  },
+  "event_count": 8,
+  "event_summary": [
+    {
+      "beat": "09:00",
+      "scope": "room",
+      "event_id": "sec_lockdown",
+      "choice_id": "tighten",
+      "rooms": [
+        "security"
+      ],
+      "notes": ""
+    },
+    {
+      "beat": "09:00",
+      "scope": "room",
+      "event_id": "burnin_fumes",
+      "choice_id": "ventilate",
+      "rooms": [
+        "burnin_theatre"
+      ],
+      "notes": ""
+    },
+    {
+      "beat": "09:00",
+      "scope": "pair",
+      "event_id": "sec_conv_spill",
+      "choice_id": "contain",
+      "rooms": [
+        "security",
+        "conveyor"
+      ],
+      "notes": ""
+    },
+    {
+      "beat": "13:00",
+      "scope": "room",
+      "event_id": "sec_briefing",
+      "choice_id": "drill",
+      "rooms": [
+        "security"
+      ],
+      "notes": ""
+    },
+    {
+      "beat": "13:00",
+      "scope": "room",
+      "event_id": "conveyor_tune",
+      "choice_id": "speed",
+      "rooms": [
+        "conveyor"
+      ],
+      "notes": ""
+    },
+    {
+      "beat": "13:00",
+      "scope": "room",
+      "event_id": "burnin_focus",
+      "choice_id": "ensemble",
+      "rooms": [
+        "burnin_theatre"
+      ],
+      "notes": ""
+    },
+    {
+      "beat": "16:30",
+      "scope": "room",
+      "event_id": "sec_lockdown",
+      "choice_id": "tighten",
+      "rooms": [
+        "security"
+      ],
+      "notes": ""
+    },
+    {
+      "beat": "16:30",
+      "scope": "room",
+      "event_id": "conveyor_tune",
+      "choice_id": "speed",
+      "rooms": [
+        "conveyor"
+      ],
+      "notes": ""
+    }
+  ],
+  "schema_version": "1.0.0",
+  "duration_ms": 3
+}

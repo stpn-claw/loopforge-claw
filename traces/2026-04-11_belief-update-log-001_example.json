@@ -1,0 +1,27 @@
+[
+  {
+    "update_id": "update_belief_simulation_20260411_082939_20260411_082939",
+    "timestamp": "2026-04-11T08:29:39.901750",
+    "belief_id": "belief_simulation_20260411_082939",
+    "old_confidence": 0.95,
+    "new_confidence": 0.85,
+    "reason": "Cycle trace bundle generator completed successfully",
+    "linked_cycle_id": "cycle_observe_20260411_075443",
+    "evidence_refs": [
+      "test_cycle_trace.py results",
+      "example_cycle_trace.json"
+    ]
+  },
+  {
+    "update_id": "update_belief_founder_20260411_082939_20260411_082939",
+    "timestamp": "2026-04-11T08:29:39.901750",
+    "belief_id": "belief_founder_20260411_082939",
+    "old_confidence": 0.85,
+    "new_confidence": 0.9,
+    "reason": "Persistence layer patch approved promptly",
+    "linked_cycle_id": null,
+    "evidence_refs": [
+      "Founder directive received"
+    ]
+  }
+]

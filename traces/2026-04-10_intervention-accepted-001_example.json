@@ -1,0 +1,23 @@
+{
+  "intervention_id": "int_adjust_plan_20260410_213607",
+  "timestamp": "2026-04-10T21:36:07.819733",
+  "schema_version": "1.0.0",
+  "intervention_type": "plan_adjustment",
+  "requested_effect": "Allocate 6 workers to conveyor room",
+  "risk_class": "R2",
+  "supported": true,
+  "rejection_reasons": [],
+  "mapped_changes": {
+    "type": "plan_adjustment",
+    "adjustment": "allocate_workers",
+    "room_id": "conveyor",
+    "worker_count": 6,
+    "description": "Allocate 6 workers to room conveyor"
+  },
+  "dry_run_summary": "Dry-run: Would adjust plan for room conveyor (allocate_workers)",
+  "affected_surfaces": [
+    "day_plan",
+    "simulation_inputs"
+  ],
+  "requires_approval": true
+}
