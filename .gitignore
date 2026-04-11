@@ -83,3 +83,27 @@ episode_export.json!/docs/legacy/sim2/architecture/architect_chat_history/
 runs/
 
 frontend/loopforge-godot/new-game-project/demo
+
+# --- VESPERCLAW runtime artifacts ---
+# Workspace memory directory (Claw state, belief registry, update logs)
+memory/
+
+# Temporary example files
+*.example.json
+example_*.json
+
+# Runtime observation artifacts (not curated examples)
+traces/*_observation-*.txt
+traces/*_observation-*.log
+
+# Temporary test artifacts
+test_*.json
+*.test.json
+
+# Local scratch files
+scratch_*
+*.scratch
+
+# Keep curated example artifacts under traces/ tracked:
+# traces/*_example.json - COMMITTED
+# traces/*_example.txt - COMMITTED
