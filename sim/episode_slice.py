@@ -151,6 +151,32 @@ def run_episode_slice(
     return result
 
 
+def update_beliefs_from_episode(
+    episode_result: EpisodeSliceResult,
+    belief_registry,
+    topic_key: Optional[str] = None
+):
+    """
+    Update beliefs from episode results (Patch B hook).
+    
+    This is the conservative belief update hook that connects
+    episode outcomes to VESPERCLAW's belief system with hard caps
+    on confidence changes.
+    
+    Args:
+        episode_result: Episode slice result
+        belief_registry: BeliefRegistry instance
+        topic_key: Optional specific topic key for belief matching
+    
+    Returns:
+        BeliefUpdateSummary with updates or no-update reason
+    """
+    # Import here to avoid circular import
+    from .belief_update import BeliefUpdateHook
+    hook = BeliefUpdateHook(belief_registry)
+    return hook.update_beliefs_from_episode(episode_result, topic_key)
+
+
 def _capture_inputs_snapshot(scenario_run: ScenarioRun) -> Dict[str, Any]:
     """Capture snapshot of scenario inputs for integrity verification."""
     # Convert to JSON and back to get a clean copy
