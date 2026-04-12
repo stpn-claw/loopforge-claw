@@ -177,6 +177,40 @@ def update_beliefs_from_episode(
     return hook.update_beliefs_from_episode(episode_result, topic_key)
 
 
+def generate_episode_packet(
+    episode_result: EpisodeSliceResult,
+    belief_summary,
+    what_next: str = "",
+    save_to_memory: bool = True,
+    save_example: bool = False
+):
+    """
+    Generate founder-facing episode packet (Patch C hook).
+    
+    This thin integration hook connects to the episode packet generator
+    to create readable markdown artifacts from completed episodes.
+    
+    Args:
+        episode_result: Episode slice results
+        belief_summary: BeliefUpdateSummary from update_beliefs_from_episode
+        what_next: Brief evidence-tethered next step suggestion
+        save_to_memory: Save to workspace memory directory
+        save_example: Save example to traces directory
+    
+    Returns:
+        EpisodePacket with markdown content
+    """
+    # Import here to avoid circular import
+    from .episode_packet import generate_episode_packet as _generate_packet
+    return _generate_packet(
+        episode_result,
+        belief_summary,
+        what_next,
+        save_to_memory,
+        save_example
+    )
+
+
 def _capture_inputs_snapshot(scenario_run: ScenarioRun) -> Dict[str, Any]:
     """Capture snapshot of scenario inputs for integrity verification."""
     # Convert to JSON and back to get a clean copy
