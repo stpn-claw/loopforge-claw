@@ -259,6 +259,72 @@ def execute_scenario(scenario_id: str, override_seed: Optional[int] = None) -> S
     return get_default_registry().execute(scenario_id, override_seed)
 
 
+def execute_scenario_with_modified_plan(
+    scenario_id: str,
+    plan_modifications: Dict[str, Any],
+    override_seed: Optional[int] = None,
+) -> ScenarioRun:
+    """
+    Execute a scenario with modified plan template.
+    
+    Args:
+        scenario_id: Base scenario ID
+        plan_modifications: Dict with modifications to apply to plan template
+        override_seed: Optional seed override
+    
+    Returns:
+        ScenarioRun with modified plan
+    """
+    registry = get_default_registry()
+    scenario = registry.get(scenario_id)
+    if not scenario:
+        raise ValueError(f"Scenario '{scenario_id}' not found")
+    
+    # Create modified plan template
+    modified_template = scenario.plan_template.copy()
+    
+    # Apply modifications
+    for key, value in plan_modifications.items():
+        if key in modified_template:
+            if isinstance(modified_template[key], dict) and isinstance(value, dict):
+                # Merge nested dicts (e.g., workers_allocated)
+                modified_template[key].update(value)
+            else:
+                # Replace value
+                modified_template[key] = value
+        else:
+            # Add new key
+            modified_template[key] = value
+    
+    # Use override seed if provided, otherwise use descriptor seed
+    seed = override_seed if override_seed is not None else scenario.seed
+    
+    # Build spec and state
+    spec = build_default_spec()
+    initial_state = default_state(spec, scenario.day_index)
+    
+    # Create plan from modified template
+    plan = _create_plan_from_template(modified_template, scenario.day_index)
+    
+    # Get policy by name
+    policy = _get_policy_by_name(scenario.policy_name)
+    if policy is None:
+        raise ValueError(f"Policy not found: {scenario.policy_name}")
+    
+    # Create inputs and run scenario
+    inputs = ScenarioInputs(
+        scenario_name=f"{scenario.name} (modified)",
+        seed=seed,
+        day_index=scenario.day_index,
+        plan=plan,
+        policy=policy,
+        spec=spec,
+        initial_state=initial_state,
+    )
+    
+    return run_scenario(inputs)
+
+
 def registry_to_json(registry: ScenarioRegistry, indent: int = 2) -> str:
     """Convert registry to JSON string."""
     scenarios_dict = {}
