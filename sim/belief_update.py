@@ -135,12 +135,18 @@ class BeliefUpdateHook:
         # Simple inference based on scenario name and intervention type
         scenario_lower = episode_result.scenario_name.lower()
         
-        if 'worker' in scenario_lower or 'production' in scenario_lower:
+        if 'worker' in scenario_lower or 'production' in scenario_lower or 'allocation' in scenario_lower:
             return "worker_allocation_effect_on_output"
         elif 'security' in scenario_lower or 'chaos' in scenario_lower:
             return "security_staffing_effect_on_chaos"
         elif 'plan' in scenario_lower or 'adjustment' in scenario_lower:
             return "plan_adjustment_effect_on_efficiency"
+        
+        # Fallback: default to worker allocation if we have output_value metric
+        if hasattr(episode_result.comparison, 'metric_deltas'):
+            for delta in episode_result.comparison.metric_deltas:
+                if 'output' in delta.metric_name.lower():
+                    return "worker_allocation_effect_on_output"
         
         return None
     
